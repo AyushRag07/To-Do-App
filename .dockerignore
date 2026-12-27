@@ -1,0 +1,22 @@
+# Python bytecode & cache (you already have __pycache__ in todos/)
+__pycache__/
+*.py[cod]
+
+# Local SQLite database (seen in your root folder)
+db.sqlite3
+
+# Virtual environments (in case you add one later)
+venv/
+.venv/
+env/
+
+# Git, docs & config files not needed inside the container
+.git/
+.gitignore
+.python-version
+README.md
+LICENSE
+
+# Docker files themselves
+Dockerfile
+.dockerignore
